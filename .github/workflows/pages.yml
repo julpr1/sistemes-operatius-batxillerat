@@ -26,7 +26,6 @@ jobs:
       - name: Configura GitHub Pages
         uses: actions/configure-pages@v5
         with:
-          enablement: true
       - name: Prepara els fitxers de la web
         uses: actions/upload-pages-artifact@v3
         with:
